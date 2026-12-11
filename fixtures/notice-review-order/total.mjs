@@ -1,3 +1,3 @@
-export function lineTotal(unitPriceCents, quantity) {
-  return unitPriceCents * (quantity || 1);
+export function lineTotal(unitPriceCents, quantity = 1) {
+  return unitPriceCents * quantity;
 }
